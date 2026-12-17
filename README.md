@@ -19,9 +19,28 @@
 
 We share the parts of CheeseDigg that are useful to everyone as small, MIT-licensed libraries.
 
-| Project | What it does |
-|---|---|
-| [**game-library-finder**](https://github.com/Cheesedigg/game-library-finder) | Finds the PC games installed on a Windows computer, from Steam, Epic, GOG, Xbox / Game Pass, EA, Ubisoft and more. Plain JavaScript, no native add-ons. |
+#### 🔎 [game-library-finder](https://github.com/Cheesedigg/game-library-finder)
+
+[![npm](https://img.shields.io/npm/v/game-library-finder.svg?color=orange)](https://www.npmjs.com/package/game-library-finder) [![License: MIT](https://img.shields.io/badge/license-MIT-orange.svg)](https://github.com/Cheesedigg/game-library-finder/blob/main/LICENSE)
+
+Finds the PC games installed on a Windows computer, from Steam, Epic, GOG, Xbox / Game Pass, EA, Ubisoft, Battle.net, Rockstar, Amazon and itch.io. Plain JavaScript, zero dependencies, read-only.
+
+**Install** (Node.js 18 or newer):
+
+```sh
+npm install game-library-finder
+```
+
+**Use it:**
+
+```js
+const { findInstalledGames } = require('game-library-finder');
+
+const { games } = await findInstalledGames();
+for (const game of games) console.log(game.storeName, game.name, game.installPath);
+```
+
+📖 [Full guide and examples](https://github.com/Cheesedigg/game-library-finder#readme) · 📦 [npm package](https://www.npmjs.com/package/game-library-finder) · ⬇️ [Download the code (zip)](https://github.com/Cheesedigg/game-library-finder/archive/refs/heads/main.zip)
 
 More libraries will follow.
 
