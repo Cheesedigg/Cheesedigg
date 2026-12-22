@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://cheesedigg.com"><b>cheesedigg.com</b></a>
+  <a href="https://github.com/Cheesedigg/cheesedigg-engine"><b>cheesedigg-engine on GitHub</b></a>
 </p>
 
 ---
