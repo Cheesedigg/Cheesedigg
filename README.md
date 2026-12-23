@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Cheesedigg/cheesedigg-engine"><b>cheesedigg-engine on GitHub</b></a>
+  <a href="https://github.com/Cheesedigg/one-click-trainer"><b>one-click-trainer on GitHub</b></a>
 </p>
 
 ---
@@ -19,13 +19,13 @@
 
 The parts of CheeseDigg that are useful to everyone, all MIT-licensed.
 
-#### 🔧 [cheesedigg-engine](https://github.com/Cheesedigg/cheesedigg-engine)
+#### 🔧 [one-click-trainer](https://github.com/Cheesedigg/one-click-trainer)
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-orange.svg)](https://github.com/Cheesedigg/cheesedigg-engine/blob/main/LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-orange.svg)](https://github.com/Cheesedigg/one-click-trainer/blob/main/LICENSE)
 
-Point it at a single-player PC game: it works out the game engine, finds values like health, money and speed, and turns them into tricks you can switch on and off. Works with Unity, Unreal, Godot, GameMaker, Lua, .NET, Java, RPG Maker, Ren'Py and more. Windows only, and you build it from the source.
+Point it at a single-player PC game: it works out the game engine, finds values like health, money and speed, and turns them into cheats you can switch on and off. Works with Unity, Unreal, Godot, GameMaker, Lua, .NET, Java, RPG Maker, Ren'Py and more. Windows only, and you build it from the source.
 
-📖 [Full guide and setup](https://github.com/Cheesedigg/cheesedigg-engine#readme)
+📖 [Full guide and setup](https://github.com/Cheesedigg/one-click-trainer#readme)
 
 #### 🔎 [game-library-finder](https://github.com/Cheesedigg/game-library-finder)
 
